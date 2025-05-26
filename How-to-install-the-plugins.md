@@ -7,4 +7,5 @@ I will explain here how to install your plugins
 
 2. Goto plugins inside your wordpress => Click "Add Plugin" => Click "Upload Plugin"
 ![2025-05-26 13_32_09-Plugins ‹ WordpressDevTest — WordPress — Waterfox](https://github.com/user-attachments/assets/6ccfc2e1-91f7-475a-91e0-b47e7814b76c)
+=> Click "Upload Plugin"
 ![2025-05-26 13_33_01-Add Plugins ‹ WordpressDevTest — WordPress — Waterfox](https://github.com/user-attachments/assets/7d44b94f-524a-49db-820f-ce60a5c0fcf7)
