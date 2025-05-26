@@ -13,5 +13,7 @@ I will explain here how to install your plugins
 ![2025-05-26 13_38_15-Add Plugins ‹ WordpressDevTest — WordPress — Waterfox](https://github.com/user-attachments/assets/2eb46d50-a393-43fe-91b0-3e09f4ae2b0b)
 
 4. Once the plugin is uploaded you can either Activate the plugin or go back to the Plugin Installer.
+![2025-05-26 13_38_59-Upload Plugin ‹ WordpressDevTest — WordPress — Waterfox](https://github.com/user-attachments/assets/fafa91e9-f8b9-46db-8c54-27bf7cd1fd56)
+
 
 5. Your plugin installation is done! Have fun with your plugin!
