@@ -1,3 +1,8 @@
+<img src="https://github.com/user-attachments/assets/1a33e3d3-3d69-44d9-bd58-af49612b8eae" alt="Cyberduck" height="200"><br>
+### <a href="https://cyberduck.io/" target="blank">Download cyberduck</a>
+
+***
+
 Some people prefer using an FTP client. This can offer many advantages, especially if you want more control over your websites. Unfortunately, for some users, it can be quite a task to set it up.
 
 Here is an explanation of how to set up and use an FTP client. Keep in mind that it is important to have your own web hosting. It is of little use to use an FTP client locally.
