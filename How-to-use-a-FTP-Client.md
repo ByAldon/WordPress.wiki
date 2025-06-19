@@ -14,9 +14,9 @@ Here is an explanation of how to set up and use an FTP client. Keep in mind that
 
 1. **[Web Hosting](https://en.wikipedia.org/wiki/Web_hosting_service)**: This is the place where your website files are stored. Make sure you have a web hosting provider. 
 2. **[FTP Data](https://en.wikipedia.org/wiki/File_Transfer_Protocol)**: You need this information from your web hosting provider: <br>
- - FTP server address (for example, ftp.yourwebsite.nl) <br>
- - Username <br>
- - Password <br>
+ - **FTP server address** (for example, ftp.yourwebsite.nl) <br>
+ - **Username** <br>
+ - **Password** <br>
 3. **[Cyberduck](https://en.wikipedia.org/wiki/Cyberduck)**: [Download](https://cyberduck.io/) and install Cyberduck from the official website.
 
 ### How to set up Cyberduck
