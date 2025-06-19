@@ -43,4 +43,4 @@ With these steps, you can easily use Cyberduck to manage your website files!
 
 ***
 
-If this page still did not help you go take a [search](https://duckduckgo.com/?q=How+to+use+a+FTP+Client&ia=web)!
+If this page still did not help you, [search](https://duckduckgo.com/?q=How+to+use+a+FTP+Client+with+cyberduck&ia=web)!
