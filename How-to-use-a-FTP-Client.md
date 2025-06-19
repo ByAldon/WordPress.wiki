@@ -1,5 +1,5 @@
 <img src="https://github.com/user-attachments/assets/1a33e3d3-3d69-44d9-bd58-af49612b8eae" alt="Cyberduck" height="200"><br>
-### <a href="https://cyberduck.io/" target="blank">Download cyberduck</a>
+### <a href="https://cyberduck.io/" target="blank">Directly download cyberduck</a>
 
 ***
 
