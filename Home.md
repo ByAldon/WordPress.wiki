@@ -1,4 +1,4 @@
-Welcome to the WordPress-Plugins wiki!
+Welcome to the JOLT WordPress wiki!
 
 Need help?
 
